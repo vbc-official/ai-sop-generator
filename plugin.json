@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-sop-generator",
   "homepage": "https://github.com/vbc-official",
-  "description": "Document clear Standard Operating Procedures with RACI roles, step checklists, and QA gates. Xây dựng quy trình vận hành chuẩn SOP kèm phân quyền RACI và tiêu chí kiểm soát chất lượng. Target: Operations, HR, Team Leads / Vận hành, Nhân sự, Quản lý.",
+  "description": "Document clear Standard Operating Procedures with RACI roles, step checklists, and QA gates | Xây dựng quy trình vận hành chuẩn SOP kèm phân quyền RACI và tiêu chí kiểm soát chất lượng",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Document a repeatable operational, HR, finance, customer support, or technical workflow from scratch",

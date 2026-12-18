@@ -1,7 +1,7 @@
 ---
 name: ai-sop-generator
 description: >-
-  Use when applying AI SOP Generator: Document clear Standard Operating Procedures with RACI roles, step checklists, and QA gates. / Xây dựng quy trình vận hành chuẩn SOP kèm phân quyền RACI và tiêu chí kiểm soát chất lượng.
+  Use when you need to document clear Standard Operating Procedures with RACI roles, step checklists, and QA gates | Kích hoạt khi cần xây dựng quy trình vận hành chuẩn SOP kèm phân quyền RACI và tiêu chí kiểm soát chất lượng.
 ---
 
 # AI SOP Generator
